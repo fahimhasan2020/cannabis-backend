@@ -1,0 +1,10 @@
+# node seeders/UserSeeder.js;
+# node seeders/categories/category.js;
+# node seeders/ProductSeeder.js;
+# node seeders/site-setting/SiteSetting.js;
+# node seeders/OrderSeeder.js;
+# node seeders/WithdrawSeeder.js;
+# node seeders/employed-driver/employedDriver.js;
+# node seeders/shop-sub-categories/shop-sub-category.js;
+# node seeders/new-schema-and-missing-field/storeTypeData.js;
+node seeders/state/state.js;

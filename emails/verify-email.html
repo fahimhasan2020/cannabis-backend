@@ -1,0 +1,11 @@
+{% extends 'layouts/default.html' %} {% block content %}
+<p>Hello {{ user.firstName }}</p>
+
+<p>
+	Thank you for registration. Before you can start using the site, you must first verify your email. <br />
+	Please click <a href="{{ emailVerifyLink }}">here</a> or copy the link below and paste it into your browser.
+
+	<br />
+	{{ emailVerifyLink }}
+</p>
+{% endblock %}
