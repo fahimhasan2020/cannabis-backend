@@ -1,0 +1,27 @@
+from django.db import models
+
+
+class SiteSetting(models.Model):
+    email = models.EmailField()
+    phone = models.CharField(max_length=50, blank=True)
+    initial_delivery_charge_amount = models.DecimalField(max_digits=10, decimal_places=2, default=0)
+    initial_delivery_charge_type = models.CharField(max_length=20, choices=[('fixed', 'Fixed'), ('percentage', 'Percentage')], default='fixed')
+    delivery_charge_amount = models.DecimalField(max_digits=10, decimal_places=2, default=0)
+    delivery_charge_type = models.CharField(max_length=20, choices=[('fixed', 'Fixed'), ('percentage', 'Percentage')], default='fixed')
+    service_fee_amount = models.DecimalField(max_digits=10, decimal_places=2, default=0)
+    service_fee_type = models.CharField(max_length=20, choices=[('fixed', 'Fixed'), ('percentage', 'Percentage')], default='fixed')
+    driver_fee_amount = models.DecimalField(max_digits=10, decimal_places=2, default=0)
+    driver_fee_type = models.CharField(max_length=20, choices=[('fixed', 'Fixed'), ('percentage', 'Percentage')], default='fixed')
+    vendor_monthly_fee_amount = models.DecimalField(max_digits=10, decimal_places=2, default=0)
+    vendor_monthly_fee_type = models.CharField(max_length=20, choices=[('fixed', 'Fixed'), ('percentage', 'Percentage')], default='fixed')
+    driver_payment_processing_fee_amount = models.DecimalField(max_digits=10, decimal_places=2, default=0)
+    driver_payment_processing_fee_type = models.CharField(max_length=20, choices=[('fixed', 'Fixed'), ('percentage', 'Percentage')], default='fixed')
+    order_tax_amount = models.DecimalField(max_digits=10, decimal_places=2, default=0)
+    order_tax_type = models.CharField(max_length=20, choices=[('fixed', 'Fixed'), ('percentage', 'Percentage')], default='fixed')
+    app_coupon_amount = models.DecimalField(max_digits=10, decimal_places=2, default=0)
+    maximum_discount_amount = models.DecimalField(max_digits=10, decimal_places=2, default=0)
+    minimum_order_amount = models.DecimalField(max_digits=10, decimal_places=2, default=0)
+    discount_type = models.CharField(max_length=20, choices=[('fixed', 'Fixed'), ('percentage', 'Percentage')], default='fixed')
+    app_coupon_code = models.CharField(max_length=100, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
